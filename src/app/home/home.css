@@ -1,0 +1,8 @@
+h2{
+    color: #c50f37;
+}
+:host {
+  display: block; /* Required because custom elements are inline by default */
+  background-color: rgb(110, 136, 192);
+  height: 100vh;
+}

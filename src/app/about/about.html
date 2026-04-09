@@ -1,0 +1,24 @@
+<p>about works!</p>
+<h2>About Page</h2>
+<button (click)="goToHome()">Go to Home Page</button>
+<button (click)="goToUserDetails()">Go to User Details</button>
+
+<h3>About Us</h3>
+<h2>User Table</h2>
+
+<table border="1px solid black">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+     <th>Contact Number</th>
+    <th>Email</th>
+   
+  </tr>
+
+  <tr *ngFor="let user of Users">
+    <td>{{ user.id }}</td>
+    <td>{{ user.name }}</td>
+    <td>{{ user.contactnumber }}</td>
+    <td>{{ user.emailid }}</td>
+  </tr>
+</table>
